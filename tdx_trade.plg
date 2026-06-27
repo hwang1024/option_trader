@@ -1,0 +1,51 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: tdx_trade - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\HP\AppData\Local\Temp\RSP481E.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /I "C:\Program Files (x86)\Microsoft Speech SDK 5.1\Include" /D "WIN32" /D "_DEBUG" /D "_CONSOLE" /D "_MBCS" /D "_AFXDLL" /FR"Debug/" /Fp"Debug/tdx_trade.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"D:\tdx_trade\tdx_3rd_software.cpp"
+"D:\tdx_trade\tdx_stockprice.cpp"
+"D:\tdx_trade\tdx_trade.cpp"
+]
+Creating command line "cl.exe @C:\Users\HP\AppData\Local\Temp\RSP481E.tmp" 
+Creating temporary file "C:\Users\HP\AppData\Local\Temp\RSP481F.tmp" with contents
+[
+/nologo /MDd /W3 /Gm /GX /ZI /Od /I "C:\Program Files (x86)\Microsoft Speech SDK 5.1\Include" /D "WIN32" /D "_DEBUG" /D "_CONSOLE" /D "_MBCS" /D "_AFXDLL" /FR"Debug/" /Fp"Debug/tdx_trade.pch" /Yc"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"D:\tdx_trade\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\HP\AppData\Local\Temp\RSP481F.tmp" 
+Creating temporary file "C:\Users\HP\AppData\Local\Temp\RSP4820.tmp" with contents
+[
+/nologo /subsystem:console /incremental:yes /pdb:"Debug/tdx_trade.pdb" /map:"Debug/tdx_trade.map" /debug /machine:I386 /out:"Debug/tdx_trade.exe" /pdbtype:sept 
+.\Debug\StdAfx.obj
+.\Debug\tdx_3rd_software.obj
+.\Debug\tdx_stockprice.obj
+.\Debug\tdx_trade.obj
+]
+Creating command line "link.exe @C:\Users\HP\AppData\Local\Temp\RSP4820.tmp"
+<h3>Output Window</h3>
+Compiling...
+StdAfx.cpp
+Compiling...
+tdx_3rd_software.cpp
+tdx_stockprice.cpp
+tdx_trade.cpp
+Generating Code...
+Linking...
+Creating command line "bscmake.exe /nologo /o"Debug/tdx_trade.bsc"  .\Debug\StdAfx.sbr .\Debug\tdx_3rd_software.sbr .\Debug\tdx_stockprice.sbr .\Debug\tdx_trade.sbr"
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+tdx_trade.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
